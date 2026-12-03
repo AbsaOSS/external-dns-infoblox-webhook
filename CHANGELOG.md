@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.8.1](https://github.com/AbsaOSS/external-dns-infoblox-webhook/compare/v1.8.0...v1.8.1) (2026-12-03)
+
+
+### Bug Fixes
+
+* stop uploading nonexistent Cosign certificate artifacts ([d53e6a1](https://github.com/AbsaOSS/external-dns-infoblox-webhook/commit/d53e6a198d152b9b22cc440501b78484d9575a10))
+
 ## [1.8.0](https://github.com/AbsaOSS/external-dns-infoblox-webhook/compare/v1.7.2...v1.8.0) (2026-10-28)
 
 
